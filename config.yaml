@@ -1,0 +1,10 @@
+jira:
+  url: ${JIRA_URL}
+  email: ${JIRA_EMAIL}
+  api_token: ${JIRA_API_TOKEN}
+  password: ${JIRA_PASSWORD}
+  username: ${JIRA_USERNAME}
+  api_version: ${JIRA_API_VERSION}
+  request_timeout: ${JIRA_REQUEST_TIMEOUT}
+daily_target_mins: 480 # 8 часов
+target_tolerance: 30 # минут
